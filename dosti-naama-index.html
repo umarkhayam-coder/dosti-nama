@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dosti Naama — Umar Khayam</title>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;700&family=Inter:wght@300;600&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0b1020;--card:#0f1724;--muted:#9aa4b2;--accent:#f6d365}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter, Arial, sans-serif;background:linear-gradient(180deg,#071126 0%, #081228 50%, #071226 100%);color:#e6eef6;}
+    .container{max-width:900px;margin:36px auto;padding:28px}
+    header{background:linear-gradient(90deg, rgba(246,211,101,0.08), rgba(246,211,101,0.02));border-radius:14px;padding:26px 28px;display:flex;align-items:center;gap:18px}
+    .logo{width:76px;height:76px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#f6d365,#fda085);color:#112; font-weight:700;font-family:Merriweather, serif}
+    h1{font-family:Merriweather, serif;margin:0;font-size:28px}
+    p.lead{margin:4px 0 0;color:var(--muted)}
+    main{margin-top:20px}
+    .card{background:rgba(255,255,255,0.03);padding:20px;border-radius:12px;margin-bottom:16px}
+    h2{margin:0 0 8px 0;font-family:Merriweather, serif}
+    .meta{color:var(--muted);font-size:14px}
+    .toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+    .chip{padding:8px 12px;background:rgba(255,255,255,0.02);border-radius:999px;font-size:13px;color:#dbe7ff;text-decoration:none}
+    footer{margin-top:28px;text-align:center;color:var(--muted);font-size:13px}
+    .print{margin-left:auto;background:transparent;border:1px solid rgba(255,255,255,0.06);padding:8px 12px;border-radius:8px;color:#dbe7ff;cursor:pointer}
+    @media (max-width:600px){.container{margin:18px;padding:16px}.logo{width:56px;height:56px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">DN</div>
+      <div>
+        <h1>Dosti Naama <span style="font-weight:400">by</span> <strong>Umar Khayam</strong></h1>
+        <p class="lead">Yaadon ka ek chhota safar — Neesu ke naam</p>
+      </div>
+      <button class="print" onclick="window.print()">Print</button>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2>Muqaddima — Dosti ki Dastaan</h2>
+        <p class="meta">Ek chhota sa aaghaz, likha gaya dil se. (Roman Urdu)</p>
+        <p>Yeh kitaab un lamhon ka majmua hai jo humne saath guzare. Har yaad ek ret ka zarr hai — choti magar chamakti hui. Neesu, yeh tumhare naam...</p>
+      </section>
+
+      <section class="card">
+        <h2>Table of Contents</h2>
+        <div class="toc">
+          <a class="chip" href="#yaadein">Yaadein</a>
+          <a class="chip" href="#khaas">Khaas Lamhe</a>
+          <a class="chip" href="#aakhri">Aakhri Khat</a>
+          <a class="chip" href="#contact">Contact</a>
+        </div>
+      </section>
+
+      <article id="yaadein" class="card">
+        <h2>Yaadein</h2>
+        <p>Tumhare saath bitaye woh din — subah ki chai, raat ki batein, aur woh khamosh muskurahat. Har tasveer ke piche ek kahani chhupi hai; main inhe yahan likhta hoon taake kabhi bhool na jaoon.</p>
+      </article>
+
+      <article id="khaas" class="card">
+        <h2>Khaas Lamhe</h2>
+        <p>Tumhari muskurahat, tumhara beparwah andaaz, aur chhoti chhoti baatein jo sirf hamari thi — sab yahan safe hain. Agar tum chaho to isko password-protect karna bhi seekha doonga.</p>
+      </article>
+
+      <article id="aakhri" class="card">
+        <h2>Aakhri Khat</h2>
+        <p>"Alvida, meray dil ke musaafir" — kuch alfaaz kabhi mukammal nahi hote, magar phir bhi likh diye.</p>
+      </article>
+
+      <section id="contact" class="card">
+        <h2>Contact</h2>
+        <p class="meta">Yeh website Umar Khayam ki personal yaadon ke liye hai.</p>
+        <p>© 2025 Umar — Dosti Naama</p>
+      </section>
+
+      <footer>
+        Made with ❤️ — agar chaho to main isay Netlify pe upload kar doon aur tumhe ek live link de doon.
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
